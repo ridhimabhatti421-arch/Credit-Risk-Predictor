@@ -4,7 +4,7 @@ A machine learning web app that estimates the probability that a loan applicant 
 
 The model is an XGBoost classifier trained on 32,000+ loan records, with probability calibration and a custom decision threshold tuned for F1-score. The app is built with Streamlit.
 
-🔗 **Live demo:** 
+🔗 **Live demo:**   https://credit-risk-predictor-z3etuzd9wrppw6obmug82r.streamlit.app/
 
 ---
 
@@ -155,4 +155,4 @@ credit-risk-predictor/
 ## Author
 
 **Your Name**
-[GitHub] · [LinkedIn]
+GitHub: https://github.com/ridhimabhatti421-arch  ·   LinkedIn :  www.linkedin.com/in/ridhima-bhatti-6601172a0
